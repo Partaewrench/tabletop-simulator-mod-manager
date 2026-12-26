@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://partaewrench.github.io/tabletop-simulator-mod-manager/sitemap.xml
